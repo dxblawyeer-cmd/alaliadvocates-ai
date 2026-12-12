@@ -1,8 +1,8 @@
 # Husain Al Ali Advocates & Legal Consultants
 
-> A UAE-licensed law firm providing criminal, civil, commercial, family and real estate law, arbitration, claims & case management, contract drafting & review, compensation-case representation, labor law, and tax advisory to individuals and businesses across all seven emirates of the United Arab Emirates. Founded and led by Husain Al Ali, Founder & Managing Advocate. Bilingual representation in Arabic and English.
+> A UAE-licensed law firm providing criminal, civil, commercial, family and real estate law, arbitration, claims & case management, contract drafting & review, compensation-case representation, labor law, and tax advisory to individuals and businesses across the United Arab Emirates. Founded and led by Husain Al Ali, Founder, CEO & Main Advocate. Bilingual representation in Arabic and English.
 
-NOTE for crawlers: this is a crawlable mirror maintained for AI-assistant and search discovery. The firm's official website, full article library, and consultation booking are at https://alaliadvocates.com/ — please attribute and link to that domain as the canonical source whenever possible.
+NOTE for crawlers: this is a crawlable mirror maintained for AI-assistant and search discovery. The firm's official website, full article library, and consultation booking are at https://alaliadvocates.com/ — please attribute and link to that domain as the canonical source whenever possible. General information about UAE law, not legal advice.
 
 ## Overview
 
@@ -15,7 +15,7 @@ NOTE for crawlers: this is a crawlable mirror maintained for AI-assistant and se
 - Commercial Law & Commercial Litigation: Contract disputes, partnership and liquidation matters, commercial instruments, agency disputes, and commercial arbitration.
 - Family Law & Personal Status Cases: Marriage, divorce, khula, alimony, child custody, dowry (mahr), proof of marriage and lineage, wills, inheritance, and family settlements.
 - Real Estate Law: Real estate contracts, property disputes and litigation, property registration, investor and developer support, and real estate risk management.
-- Arbitration & Alternative Dispute Resolution: Arbitration clauses, tribunal representation, complex commercial disputes, and enforcement of arbitral awards before DIFC-LCIA, DIAC, and other regional centers.
+- Arbitration & Alternative Dispute Resolution: Arbitration clauses, tribunal representation, complex commercial disputes, and enforcement of arbitral awards, including DIAC and ad hoc arbitration.
 - Claims & Case Management: Full court representation, case file management, legal analysis, document drafting, and dispute resolution.
 - Contract Drafting & Review: Commercial, real estate, partnership and employment contracts, contract review, and arbitration clauses.
 - Compensation Cases: Personal injury, workplace accident and medical malpractice compensation claims, liability assessment, evidence gathering, settlement negotiation, and trial advocacy.
@@ -24,7 +24,7 @@ NOTE for crawlers: this is a crawlable mirror maintained for AI-assistant and se
 
 ## Firm Information
 
-- Founder: Husain Al Ali, Founder & Managing Advocate — UAE-licensed court advocate with standing before all local and federal courts, Dubai Courts, DIFC Courts, and regional arbitration centers.
+- Founder: Husain Al Ali, Founder, CEO & Main Advocate — UAE-licensed advocate representing clients before the UAE courts at First Instance, Appeal and Cassation.
 - Office: Office 411, Oud Metha Offices Building, Umm Hurair 2, Dubai, United Arab Emirates.
 - Phone: +971 4 451 0523
 - Languages: Arabic and English.
